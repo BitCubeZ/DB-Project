@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<head>
+    <title>Inventory</title>
+</head>
+<body>
+    <h1>Inventory</h1>
+    <table border="1">
+        <tr>
+            <th>Username</th>
+            <th>Item</th>
+            <th>Quantity</th>
+        </tr>
+        {% for item in inventory %}
+        <tr>
+            <td>{{ item.Username }}</td>
+            <td>{{ item.ItemName }}</td>
+            <td>{{ item.Quantity }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <ul>
+    <li><a href="/">Back to hub</a></li>
+    </ul>
+</body>

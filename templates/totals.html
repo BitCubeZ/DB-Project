@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<head>
+    <title>Totals</title>
+</head>
+<body>
+    <h1>Total Items Per User</h1>
+    <table border="1">
+        <tr>
+            <th>Username</th>
+            <th>Total Items</th>
+        </tr>
+        {% for row in results %}
+        <tr>
+            <td>{{ row.Username }}</td>
+            <td>{{ row.TotalItems }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <ul>
+    <li><a href="/">Back to hub</a></li>
+    </ul>
+</body>

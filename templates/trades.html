@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<head>
+    <title>Trades</title>
+</head>
+<body>
+    <h1>All trades</h1>
+    <table border="1">
+        <tr>
+            <th>Trade ID</th>
+            <th>Sender</th>
+            <th>Receiver</th>
+            <th>Item</th>
+            <th>Quantity</th>
+            <th>Status</th>
+        </tr>
+        {% for t in trades %}
+        <tr>
+            <td>{{ t.TradeId }}</td>
+            <td>{{ t.Sender }}</td>
+            <td>{{ t.Receiver }}</td>
+            <td>{{ t.ItemName }}</td>
+            <td>{{ t.Quantity }}</td>
+            <td>{{ t.Status }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <ul>
+    <a href="/">Back to hub</a>
+    </ul>
+</body>

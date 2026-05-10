@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<head>
+    <title>Supported items</title>
+</head>
+<body>
+    <h1>Supported items</h1>
+    <table border="1">
+        <tr>
+            <th>Item ID</th>
+            <th>item name</th>
+        </tr>
+        {% for item in items %}
+        <tr>
+            <td>{{ item.ItemId }}</td>
+            <td>{{ item.ItemName }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <ul>
+    <li><a href="/">Back to hub</a></li>
+    </ul>
+</body>

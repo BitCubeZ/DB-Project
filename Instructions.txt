@@ -1,0 +1,9 @@
+You might need to install Flask if you haven't already.
+
+use the following command in your commandprompt:
+
+pip install Flask
+
+It's also recommended to use MySQLWorkbench. There you can import the database and make changes and stuff. Make sure to use the same password as in the python-file. 
+
+MAKE SURE TO CHANGE THE PASSWORD!
